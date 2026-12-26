@@ -1,0 +1,11 @@
+rank,driver_name,importance_score,raw_feature
+1,Engagement Score,0.0822,engagement_score
+2,Burnout Score,0.0734,burnout_score
+3,Salary vs. Market (%),0.0706,salary_vs_market_pct
+4,Manager Relationship Score,0.0617,manager_relationship_score
+5,Commute Time (Minutes),0.0605,commute_minutes
+6,Tenure (Years),0.0604,tenure_years
+7,Salary (USD),0.0583,salary_usd
+8,Days in Office Required,0.0558,days_in_office_required
+9,Weekly Work Hours,0.0499,weekly_hours
+10,Age,0.048,age
